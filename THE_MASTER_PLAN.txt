@@ -1,0 +1,59 @@
+=== THE ULTIMATE STORAGE PLAN (By AuDHDly Kat) ===
+
+This guide covers your current Terabox cloud setup and your future UGREEN NAS transition.
+
+---
+SECTION 1: YOUR CLOUD DRIVES (TERABOX)
+---
+1. THE REGULAR DRIVE (Z:):
+   Double-click 'mount_drive.bat'. This is for your normal, non-encrypted files.
+2. THE SECRET DRIVE (S:):
+   Double-click 'mount_secret.bat'. Everything you put here is ENCRYPTED.
+   Terabox cannot see these files, only you can.
+3. HOW TO STOP:
+   Double-click 'unmount_drive.bat' (stops ALL drives).
+4. IF IT FAILS:
+   Check 'mount_log.txt' or 'mount_log_secret.txt'.
+5. UPDATING THE COOKIE:
+   - If the drive stops working, get a new cookie from the website.
+   - Run: .\rclone.exe config update Terabox cookie="PASTE_NEW_COOKIE_HERE"
+
+---
+SECTION 2: YOUR UGREEN NAS SETUP (4-BAY)
+---
+DRIVE SIZES: 12TB, 8TB, 2TB, 1TB (Total 23TB)
+
+1. THE CONFIGURATION:
+   - When setting up the UGREEN, choose "BASIC" or "INDEPENDENT" for each drive.
+   - DO NOT choose RAID 5/6 (This would limit you to 4TB total!).
+   - "Basic" allows you to see all 23TB across 4 separate volumes.
+
+2. THE ASSIGNMENTS:
+   - Volume 1 (12TB): Large Movies, TV Shows, Games.
+   - Volume 2 (8TB): General storage, secondary backups.
+   - Volume 3 (2TB): YOUR "IMPORTANT" DRIVE. Sync this with Terabox.
+   - Volume 4 (1TB): Temporary downloads or "Scratch" files.
+
+---
+SECTION 3: MOVING FROM CLOUD TO NAS
+---
+Once the NAS is online:
+1. Don't download to your PC first. We will install Rclone directly on the UGREEN (using Docker).
+2. The NAS will talk directly to Terabox and "suck" the files down to your 12TB drive.
+3. This is faster and doesn't require your PC to stay on.
+
+---
+SECTION 4: WEBSITE & GITHUB MAINTENANCE
+---
+To update your public website (AuDHDly Kat version):
+1. Edit 'index.html' in Android Studio.
+2. Run these 3 commands in the Terminal:
+   git add .
+   git commit -m "Describe your change"
+   git push
+
+---
+PRO-TIP FOR AuDHDly Kat:
+Use the 2TB drive as a mirror of your 2TB Terabox account.
+"If it's in the cloud, it's on the 2TB drive."
+This keeps your brain organized and your files safe!

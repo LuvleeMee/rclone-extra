@@ -48,3 +48,69 @@ The service rclone has been started.
 2026/06/22 04:42:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
 2026/06/22 04:43:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
 2026/06/22 04:44:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:45:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:46:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:47:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:48:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:49:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:50:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:51:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:52:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:53:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:54:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:55:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:56:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:57:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:58:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:59:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 06:01:03 INFO  : Terabox root '': poll-interval is not supported by this remote
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2014-05-09-12_07_03_668.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2014-05-09-12_07_03_668.JPG was removed, freed 65536 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-08-25-09_39_36_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-08-25-09_39_36_000.MP4 was removed, freed 12578816 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-10-11-10_12_05_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-10-11-10_12_05_000.MP4 was removed, freed 258048 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2014-12-30-11_27_02_000.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2014-12-30-11_27_02_000.JPG was removed, freed 258048 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2015-02-01-05_49_11_819.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2015-02-01-05_49_11_819.JPG was removed, freed 65536 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2026-04-28-10_33_10_000.MOV: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2026-04-28-10_33_10_000.MOV was removed, freed 13658172 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2014-05-09-12_09_36_325.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2014-05-09-12_09_36_325.JPG was removed, freed 65536 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2015-04-12-11_15_02_534.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2015-04-12-11_15_02_534.JPG was removed, freed 126976 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2016-10-09-05_18_46_000.PNG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2016-10-09-05_18_46_000.PNG was removed, freed 535328 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2022-09-09-11_27_23_000.MOV: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2022-09-09-11_27_23_000.MOV was removed, freed 5869820 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-10-11-10_11_40_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-10-11-10_11_40_000.MP4 was removed, freed 258048 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2014-05-09-12_08_54_292.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2014-05-09-12_08_54_292.JPG was removed, freed 65536 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Photos/2017-07-29-10_38_55_974.JPG: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Photos/2017-07-29-10_38_55_974.JPG was removed, freed 126976 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2022-01-18-05_46_00_000.mp4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2022-01-18-05_46_00_000.mp4 was removed, freed 795704 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2022-10-29-10_01_27_000.MOV: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2022-10-29-10_01_27_000.MOV was removed, freed 1066999 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-08-25-09_18_34_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-08-25-09_18_34_000.MP4 was removed, freed 16773120 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-08-25-09_43_22_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-08-25-09_43_22_000.MP4 was removed, freed 15724544 bytes
+2026/06/22 06:01:03 INFO  : iPhone (2026-06-12)/Videos/2025-10-11-10_42_08_000.MP4: vfs cache: removed cache file as Removing old cache file not in use
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache RemoveNotInUse (maxAge=3600000000000, emptyOnly=false): item iPhone (2026-06-12)/Videos/2025-10-11-10_42_08_000.MP4 was removed, freed 5238784 bytes
+2026/06/22 06:01:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 18) in use 0, to upload 0, uploading 0, total size 0 (was 70.125Mi)
+2026/06/22 06:01:03 ERROR : symlinks not supported without the --links flag: /
+The service rclone has been started.
+2026/06/22 06:02:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:03:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:04:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:05:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:06:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:07:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:08:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:09:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:10:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:11:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 06:12:03 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)

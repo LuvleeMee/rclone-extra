@@ -3,116 +3,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rclone-extra | Terabox, iCloud, Alist & Teldrive</title>
+    <title>rclone-extra | Terabox & iCloud</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
     <style>
-        :root { --primary: #007bff; }
-        nav { border-bottom: 1px solid #e1e4e8; margin-bottom: 2rem; }
-        .hero { text-align: center; padding: 4rem 0; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 15px; margin-bottom: 2rem; }
-        .tag { background: #e7f3ff; color: #007bff; padding: 0.2rem 0.6rem; border-radius: 5px; font-size: 0.8rem; font-weight: bold; }
-        pre { background: #2d3436; color: #dfe6e9; padding: 1rem; border-radius: 8px; overflow-x: auto; position: relative; }
-        .card { border: 1px solid #eee; padding: 1.5rem; border-radius: 8px; height: 100%; background: white; transition: transform 0.2s; }
-        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
-        .disclaimer { font-size: 0.9rem; color: #636e72; border-left: 4px solid #fab1a0; padding-left: 1rem; margin-top: 3rem; }
-        .step { margin-bottom: 1.5rem; border-bottom: 1px solid #f1f1f1; padding-bottom: 1rem; }
-        .step-number { background: #007bff; color: white; border-radius: 50%; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px; font-weight: bold; flex-shrink: 0; }
-        .step-header { display: flex; align-items: center; margin-bottom: 0.5rem; }
-        .download-btn { font-size: 1.2rem; padding: 1rem 2rem; }
-        .pro-tip { background: #fff4e6; border-left: 4px solid #fd7e14; padding: 1rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
-        .cookie-visual { background: #fdfdfd; border: 1px dashed #ccc; padding: 0.5rem; font-family: monospace; font-size: 0.85rem; color: #555; }
+        :root {
+            --primary: #9b59b6;
+            --primary-glow: rgba(155, 89, 182, 0.5);
+            --background-color: #0f0c29;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #1a1a2e, #16213e);
+            color: #ffffff;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .hero { padding: 6rem 0; text-align: center; }
+
+        h1 {
+            font-size: 4.5rem;
+            background: linear-gradient(to right, #ffffff, #a29bfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .tagline { font-size: 1.6rem; color: #dfe6e9; margin-bottom: 2rem; }
+
+        /* The Special Guide Section */
+        #setup {
+            border: 2px solid #9b59b6;
+            box-shadow: 0 0 30px var(--primary-glow);
+            background: rgba(0, 0, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .step-container {
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .step-container::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 40px;
+            bottom: -30px;
+            width: 2px;
+            background: linear-gradient(to bottom, #9b59b6, transparent);
+        }
+
+        .step-container:last-child::before { display: none; }
+
+        .step-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 32px;
+            height: 32px;
+            background: #9b59b6;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px #9b59b6;
+            font-weight: bold;
+            z-index: 2;
+        }
+
+        .step-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        .step-card:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: #a29bfe;
+            transform: translateX(10px);
+        }
+
+        .step-card h4 { color: #a29bfe !important; margin-bottom: 0.5rem; font-size: 1.3rem; }
+        .step-card p { color: #ffffff !important; margin: 0; }
+
+        .download-btn {
+            background: linear-gradient(45deg, #8e44ad, #a29bfe) !important;
+            border: none !important;
+            font-weight: 800 !important;
+            padding: 1.2rem 3rem !important;
+            border-radius: 50px !important;
+            box-shadow: 0 4px 25px rgba(108, 92, 231, 0.5);
+            color: white !important;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            background: rgba(155, 89, 182, 0.2);
+            color: #a29bfe;
+            border: 1px solid #9b59b6;
+            margin: 0.5rem;
+            font-weight: 600;
+        }
+
+        footer {
+            margin-top: 5rem;
+            padding: 4rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
     </style>
 </head>
 <body>
     <nav class="container">
         <ul>
-            <li><strong>rclone-extra</strong></li>
+            <li><strong style="color: #ffffff; font-size: 1.8rem;">rclone-extra</strong></li>
         </ul>
         <ul>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#setup">Setup Guide</a></li>
-            <li><a href="https://github.com/gulp79/rclone-extra/releases" role="button">Download</a></li>
+            <li><a href="#setup" style="color: white; text-decoration: none;">Setup Guide</a></li>
+            <li><a href="https://github.com/LuvleeMee/rclone-extra" role="button" class="download-btn">DOWNLOAD</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <section class="hero">
+        <section class="hero animate__animated animate__fadeIn">
             <h1>Rclone Extra</h1>
-            <p>Access <strong>Terabox</strong>, <strong>iCloud</strong>, and more like a local hard drive.</p>
-            <div style="display: flex; gap: 10px; justify-content: center; margin-top: 1rem;">
-                <span class="tag">Zero Tech Knowledge Needed*</span>
-                <span class="tag">Windows Friendly</span>
+            <p class="tagline">Cloud storage, meet local drive.</p>
+            <div>
+                <span class="badge">✨ Terabox</span>
+                <span class="badge">🍎 iCloud</span>
+                <span class="badge">🔒 Encryption</span>
+                <span class="badge">🚀 Teldrive</span>
+                <span class="badge">📦 Alist</span>
             </div>
         </section>
 
-        <section id="setup">
-            <h2>The "Easy Way" Setup Guide</h2>
-            <p>If you aren't a "command line person," follow these exact steps to get your Terabox drive running.</p>
+        <section id="encryption" class="glass animate__animated animate__fadeInUp" style="margin-top: 4rem; border: 2px solid #27ae60; box-shadow: 0 0 20px rgba(39, 174, 96, 0.3);">
+            <h2 style="text-align: center; color: #ffffff !important; margin-bottom: 2rem;">🔒 The Secret Safe (Encryption)</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem;">Want to hide your files from Terabox? Use the <strong>Secret Drive</strong>.</p>
 
-            <div class="card" style="margin-bottom: 2rem;">
-                <h3>Step 1: Get your Secret Cookie</h3>
-                <p>Terabox doesn't have a "password" for rclone. Instead, it uses a <em>cookie</em> from your web browser.</p>
-
-                <div class="step">
-                    <div class="step-header"><span class="step-number">1</span> <strong>Login</strong></div>
-                    <p>Open <a href="https://www.terabox.com" target="_blank">Terabox.com</a> in Chrome or Edge and log in to your account.</p>
+            <div class="grid">
+                <div class="step-card" style="background: rgba(39, 174, 96, 0.1); border-color: rgba(39, 174, 96, 0.3);">
+                    <h4 style="color: #2ecc71 !important;">Private & Secure</h4>
+                    <p>Your files are scrambled <strong>before</strong> they leave your computer. Even Terabox staff cannot read them.</p>
                 </div>
-
-                <div class="step">
-                    <div class="step-header"><span class="step-number">2</span> <strong>Open the "Secret" Menu</strong></div>
-                    <p>Right-click anywhere on the Terabox page and choose <strong>Inspect</strong> (or press <strong>F12</strong> on your keyboard).</p>
+                <div class="step-card" style="background: rgba(39, 174, 96, 0.1); border-color: rgba(39, 174, 96, 0.3);">
+                    <h4 style="color: #2ecc71 !important;">Easy to Use</h4>
+                    <p>Just run <code>mount_secret.bat</code> to open your private safe. Drag and drop like a normal folder.</p>
                 </div>
+            </div>
 
-                <div class="step">
-                    <div class="step-header"><span class="step-number">3</span> <strong>Find the Network Tab</strong></div>
-                    <p>At the top of the menu that just popped up, click on <strong>Network</strong>. If you don't see anything, refresh the page (press F5).</p>
+            <div class="pro-tip" style="background: rgba(192, 57, 43, 0.2); border-left: 5px solid #e74c3c; padding: 1rem; margin-top: 2rem; border-radius: 0 10px 10px 0;">
+                <strong style="color: #e74c3c;">⚠️ WARNING:</strong> If you lose your encryption password, your secret files are <strong>gone forever</strong>. Keep it safe!
+            </div>
+        </section>
+
+        <section id="setup" class="glass animate__animated animate__fadeInUp" style="margin-top: 4rem;">
+            <h2 style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem; color: #ffffff !important;">The "Easy Way" Guide 🐱</h2>
+
+            <div class="step-container">
+                <div class="step-icon">1</div>
+                <div class="step-card">
+                    <h4>🌐 Login to Terabox</h4>
+                    <p>Open <a href="https://www.terabox.com" target="_blank" style="color: #a29bfe;">Terabox.com</a> in your browser and sign in.</p>
                 </div>
+            </div>
 
-                <div class="step">
-                    <div class="step-header"><span class="step-number">4</span> <strong>Find the "www.terabox.com" entry</strong></div>
-                    <p>In the list of items, find one named <code>www.terabox.com</code>. Click on it once.</p>
+            <div class="step-container">
+                <div class="step-icon">2</div>
+                <div class="step-card">
+                    <h4>🛠️ Open the Secret Menu</h4>
+                    <p>Right-click anywhere on the page and click <strong>Inspect</strong>. Then click the <strong>Network</strong> tab at the top.</p>
                 </div>
+            </div>
 
-                <div class="step">
-                    <div class="step-header"><span class="step-number">5</span> <strong>Copy the Cookie</strong></div>
-                    <p>On the right side, scroll down until you see a line that starts with <code>cookie:</code>. It will be a very long mess of text.</p>
-                    <div class="pro-tip">
-                        <strong>What to look for:</strong> The text you need usually starts with <code>ndus=</code> or <code>PANWEB=</code>. Copy that whole long string of text!
+            <div class="step-container">
+                <div class="step-icon">3</div>
+                <div class="step-card">
+                    <h4>🔑 Grab the Cookie</h4>
+                    <p>Refresh the page, find <strong>www.terabox.com</strong>, and copy the long text next to <code>cookie:</code>.</p>
+                    <div style="background: rgba(0,0,0,0.5); padding: 1rem; border-radius: 8px; margin-top: 1rem; border: 1px dashed #9b59b6; font-family: monospace; font-size: 0.8rem; overflow-x: hidden; white-space: normal; word-break: break-all; opacity: 0.8;">
+                        <span style="color: #a29bfe; font-weight: bold;">It will look like a HUGE block of text:</span><br>
+                        ndus=Y7nDrnt...[hundreds of characters]...; PANWEB=1; STOKEN=x9y8z7...; BDUSS=...;
                     </div>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #a29bfe !important;">💡 It is usually very long (200+ characters). Make sure you select the whole thing from start to finish!</p>
                 </div>
             </div>
 
-            <div class="card">
-                <h3>Step 2: Start the Drive</h3>
-                <p>Once you have the cookie, you are 90% done.</p>
-                <ol>
-                    <li>Open <code>rclone config</code> and paste that long cookie when it asks.</li>
-                    <li>Download our <strong>mount_drive.bat</strong> file.</li>
-                    <li>Double-click it! Your drive will appear in "This PC" (My Computer) instantly.</li>
-                </ol>
+            <div class="step-container">
+                <div class="step-icon">4</div>
+                <div class="step-card">
+                    <h4>💾 Mount the Drive</h4>
+                    <p>Paste the cookie into your config, then double-click <strong>mount_drive.bat</strong>. Done!</p>
+                </div>
             </div>
         </section>
 
-        <hr>
-
-        <section id="faq">
-            <h2>Common Problems</h2>
-            <details open>
-                <summary>The drive disappeared!</summary>
-                <p>Cookies expire every few weeks. If your drive stops working, just repeat the "Step 1" above to get a fresh cookie, and update your settings. Use <code>unmount_drive.bat</code> to clean up the old one first.</p>
-            </details>
-            <details>
-                <summary>Is this a virus?</summary>
-                <p>No. This is an "Open Source" project. This means you can see every line of code we wrote. Thousands of people use Rclone every day to manage their files securely.</p>
-            </details>
-        </section>
-
-        <section class="disclaimer">
-            <p><strong>Disclaimer:</strong> This is an unofficial fork. Not affiliated with the official Rclone team.</p>
-        </section>
+        <footer class="animate__animated animate__fadeIn">
+            <p style="font-size: 1.5rem;">Maintained with ✨ by <strong>AuDHDly Kat</strong></p>
+            <p style="color: #a29bfe !important;">Not affiliated with the official Rclone team.</p>
+        </footer>
     </main>
-
-    <footer class="container" style="text-align: center; padding: 3rem 0; border-top: 1px solid #eee;">
-        <p>Maintained by <strong>AuDHDly Kat</strong></p>
-    </footer>
 </body>
 </html>
