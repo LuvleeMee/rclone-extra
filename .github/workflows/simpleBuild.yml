@@ -179,7 +179,7 @@ jobs:
           path: rclone${{ endsWith(matrix.job_name, 'windows') && '.exe' || '' }}
 
 #      - name: Run tests
-#        run: |
+#        run: |\rclone config
 #          make quicktest
 #        if: matrix.quicktest
 #

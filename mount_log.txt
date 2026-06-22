@@ -1,0 +1,50 @@
+2026/06/22 03:55:10 CRITICAL: Failed to create file system for "Terabox:": didn't find backend called "terabox"
+2026/06/22 03:55:49 CRITICAL: Failed to create file system for "Terabox:": Failed to login, please try again later
+2026/06/22 03:59:12 CRITICAL: Failed to create file system for "Terabox:": Failed to login, please try again later
+2026/06/22 03:59:34 CRITICAL: Failed to create file system for "Terabox:": Failed to login, please try again later
+2026/06/22 04:05:15 CRITICAL: Failed to create file system for "Terabox:": Failed to login, please try again later
+2026/06/22 04:08:27 INFO  : Terabox root '': poll-interval is not supported by this remote
+2026/06/22 04:08:27 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 04:08:27 ERROR : symlinks not supported without the --links flag: /
+The service rclone has been started.
+2026/06/22 04:09:27 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 04:10:27 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 04:11:27 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 04:12:27 INFO  : Terabox root '': vfs cache: cleaned: objects 0 (was 0) in use 0, to upload 0, uploading 0, total size 0 (was 0)
+2026/06/22 04:13:27 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:14:27 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+The service rclone has been stopped.
+2026/06/22 04:14:31 NOTICE: Z:: Unmounted rclone mount
+2026/06/22 04:15:19 INFO  : Terabox root '': poll-interval is not supported by this remote
+2026/06/22 04:15:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:15:19 ERROR : symlinks not supported without the --links flag: /
+The service rclone has been started.
+2026/06/22 04:16:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:17:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:18:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:19:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:20:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:21:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:22:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:23:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:24:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:25:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:26:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:27:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:28:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:29:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:30:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:31:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:32:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:33:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:34:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:35:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:36:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:37:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:38:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:39:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:40:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:41:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:42:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:43:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)
+2026/06/22 04:44:19 INFO  : Terabox root '': vfs cache: cleaned: objects 18 (was 18) in use 0, to upload 0, uploading 0, total size 70.125Mi (was 70.125Mi)

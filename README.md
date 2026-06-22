@@ -1,7 +1,7 @@
 [![GitHub release](https://img.shields.io/github/v/release/gulp79/rclone-extra?include_prereleases)](https://github.com/gulp79/rclone-extra/releases/latest)  ![Total Downloads](https://img.shields.io/github/downloads/gulp79/rclone-extra/total)  ![Latest Downloads](https://img.shields.io/github/downloads/gulp79/rclone-extra/latest/total)
 
 > ⚠️ **Unofficial Fork Disclaimer**  
-> This is an **unofficial fork** of [rclone](https://rclone.org), with additional enhancements such as **Alist**, **Alist**, **iCloud Photos**, **Teldrive** and **Terabox** support.
+> This is an **unofficial fork** of [rclone](https://rclone.org), with additional enhancements such as **Alist**, **iCloud Photos**, **Teldrive** and **Terabox** support.
 > Used also in https://github.com/gulp79/Round-Sync an Android GUI to Rclone.
 > I am **not affiliated with the upstream maintainers**, and this fork **does not intend to be malicious or harmful** in any way.  
 > Please **read the source code** if you're unsure or want to verify that it behaves as described.  
@@ -209,9 +209,11 @@ The Terabox backend requires authentication using your account’s **cookie** be
 
 #### **1. Install the Modified rclone**
 
-Download and install the custom build from rclone-extra releases or compile it from source:
+Download the latest version from the [Releases](https://github.com/gulp79/rclone-extra/releases) page or compile it from source:
 
-------
+```bash
+go build
+```
 
 #### **2. Get Your Terabox Authentication Cookie**
 
@@ -241,8 +243,6 @@ Run the rclone config command:
 rclone config
 ```
 
-Mostra più linee
-
 - Choose **`n`** for a new remote.
 - Enter a name (e.g., `terabox`).
 - Select the backend: `terabox`.
@@ -254,11 +254,25 @@ Mostra più linee
 
 Verify the configuration:
 
-```
+```bash
 rclone ls terabox:
 ```
 
 If everything is correct, you should see your files listed.
+
+------
+
+#### **5. Mount the Remote (Optional)**
+
+To mount Terabox as a local drive:
+
+```bash
+rclone mount terabox: /path/to/mountpoint --vfs-cache-mode full
+```
+
+- **`--vfs-cache-mode full`** is **required** for Terabox to function correctly when mounting, as it handles the chunked upload and random access requirements of the backend.
+- On Windows, you will need [WinFsp](https://winfsp.dev/) installed.
+- Replace `/path/to/mountpoint` with your desired path (e.g., `Z:` on Windows or `/mnt/terabox` on Linux).
 
 ------
 

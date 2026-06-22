@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rclone-extra | Terabox, iCloud, Alist & Teldrive</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+        :root { --primary: #007bff; }
+        nav { border-bottom: 1px solid #e1e4e8; margin-bottom: 2rem; }
+        .hero { text-align: center; padding: 4rem 0; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 15px; margin-bottom: 2rem; }
+        .tag { background: #e7f3ff; color: #007bff; padding: 0.2rem 0.6rem; border-radius: 5px; font-size: 0.8rem; font-weight: bold; }
+        pre { background: #2d3436; color: #dfe6e9; padding: 1rem; border-radius: 8px; overflow-x: auto; position: relative; }
+        .card { border: 1px solid #eee; padding: 1.5rem; border-radius: 8px; height: 100%; background: white; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .disclaimer { font-size: 0.9rem; color: #636e72; border-left: 4px solid #fab1a0; padding-left: 1rem; margin-top: 3rem; }
+        .step { margin-bottom: 1.5rem; border-bottom: 1px solid #f1f1f1; padding-bottom: 1rem; }
+        .step-number { background: #007bff; color: white; border-radius: 50%; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; margin-right: 12px; font-weight: bold; flex-shrink: 0; }
+        .step-header { display: flex; align-items: center; margin-bottom: 0.5rem; }
+        .download-btn { font-size: 1.2rem; padding: 1rem 2rem; }
+        .pro-tip { background: #fff4e6; border-left: 4px solid #fd7e14; padding: 1rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
+        .cookie-visual { background: #fdfdfd; border: 1px dashed #ccc; padding: 0.5rem; font-family: monospace; font-size: 0.85rem; color: #555; }
+    </style>
+</head>
+<body>
+    <nav class="container">
+        <ul>
+            <li><strong>rclone-extra</strong></li>
+        </ul>
+        <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#setup">Setup Guide</a></li>
+            <li><a href="https://github.com/gulp79/rclone-extra/releases" role="button">Download</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Rclone Extra</h1>
+            <p>Access <strong>Terabox</strong>, <strong>iCloud</strong>, and more like a local hard drive.</p>
+            <div style="display: flex; gap: 10px; justify-content: center; margin-top: 1rem;">
+                <span class="tag">Zero Tech Knowledge Needed*</span>
+                <span class="tag">Windows Friendly</span>
+            </div>
+        </section>
+
+        <section id="setup">
+            <h2>The "Easy Way" Setup Guide</h2>
+            <p>If you aren't a "command line person," follow these exact steps to get your Terabox drive running.</p>
+
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3>Step 1: Get your Secret Cookie</h3>
+                <p>Terabox doesn't have a "password" for rclone. Instead, it uses a <em>cookie</em> from your web browser.</p>
+
+                <div class="step">
+                    <div class="step-header"><span class="step-number">1</span> <strong>Login</strong></div>
+                    <p>Open <a href="https://www.terabox.com" target="_blank">Terabox.com</a> in Chrome or Edge and log in to your account.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-header"><span class="step-number">2</span> <strong>Open the "Secret" Menu</strong></div>
+                    <p>Right-click anywhere on the Terabox page and choose <strong>Inspect</strong> (or press <strong>F12</strong> on your keyboard).</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-header"><span class="step-number">3</span> <strong>Find the Network Tab</strong></div>
+                    <p>At the top of the menu that just popped up, click on <strong>Network</strong>. If you don't see anything, refresh the page (press F5).</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-header"><span class="step-number">4</span> <strong>Find the "www.terabox.com" entry</strong></div>
+                    <p>In the list of items, find one named <code>www.terabox.com</code>. Click on it once.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-header"><span class="step-number">5</span> <strong>Copy the Cookie</strong></div>
+                    <p>On the right side, scroll down until you see a line that starts with <code>cookie:</code>. It will be a very long mess of text.</p>
+                    <div class="pro-tip">
+                        <strong>What to look for:</strong> The text you need usually starts with <code>ndus=</code> or <code>PANWEB=</code>. Copy that whole long string of text!
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Step 2: Start the Drive</h3>
+                <p>Once you have the cookie, you are 90% done.</p>
+                <ol>
+                    <li>Open <code>rclone config</code> and paste that long cookie when it asks.</li>
+                    <li>Download our <strong>mount_drive.bat</strong> file.</li>
+                    <li>Double-click it! Your drive will appear in "This PC" (My Computer) instantly.</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="faq">
+            <h2>Common Problems</h2>
+            <details open>
+                <summary>The drive disappeared!</summary>
+                <p>Cookies expire every few weeks. If your drive stops working, just repeat the "Step 1" above to get a fresh cookie, and update your settings. Use <code>unmount_drive.bat</code> to clean up the old one first.</p>
+            </details>
+            <details>
+                <summary>Is this a virus?</summary>
+                <p>No. This is an "Open Source" project. This means you can see every line of code we wrote. Thousands of people use Rclone every day to manage their files securely.</p>
+            </details>
+        </section>
+
+        <section class="disclaimer">
+            <p><strong>Disclaimer:</strong> This is an unofficial fork. Not affiliated with the official Rclone team.</p>
+        </section>
+    </main>
+
+    <footer class="container" style="text-align: center; padding: 3rem 0; border-top: 1px solid #eee;">
+        <p>Maintained by <strong>AuDHDly Kat</strong></p>
+    </footer>
+</body>
+</html>

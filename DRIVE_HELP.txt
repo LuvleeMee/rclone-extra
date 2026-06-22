@@ -1,0 +1,27 @@
+=== TERABOX DRIVE HELP & TROUBLESHOOTING ===
+
+1. HOW TO START THE DRIVE
+   - Double-click 'mount_drive.bat'.
+   - The window will close automatically after 5 seconds.
+   - The Z: drive will appear in "This PC".
+
+2. HOW TO STOP THE DRIVE
+   - Double-click 'unmount_drive.bat'.
+
+3. IF THE DRIVE DISAPPEARS OR FAILS
+   - This usually means your Terabox Cookie has expired.
+   - Check 'mount_log.txt' for errors.
+
+4. HOW TO UPDATE THE COOKIE (If it expires)
+   a. Log in to Terabox.com in your browser.
+   b. Press F12 -> Network tab -> Refresh the page.
+   c. Click on 'www.terabox.com', find "Cookie:" in Request Headers.
+   d. Copy the WHOLE string (starts with ndus= or similar).
+   e. Open a terminal in this folder and run:
+      .\rclone.exe config update Terabox cookie="YOUR_NEW_COOKIE_HERE"
+
+5. FILES CREATED FOR YOU:
+   - mount_drive.bat   (Starts the drive in background)
+   - unmount_drive.bat (Stops the drive)
+   - mount_log.txt     (Shows errors if things go wrong)
+   - rclone.exe        (The special version that supports Terabox)
